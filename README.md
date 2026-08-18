@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Luis Roman
 
-<!--
-**Luis-Roman-Dev/Luis-Roman-Dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a cybersecurity professional who enjoys turning practical problems into reliable tools.
 
-Here are some ideas to get you started:
+## What I build
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- macOS utilities and workflow tools
+- Security-minded automation
+- Practical AI-assisted applications and experiments
+- Clear documentation and repeatable workflows
+
+## How I work
+
+I value privacy, least privilege, local-first development, and tools that solve real problems without unnecessary complexity.
+
+## Current focus
+
+I'm building a public portfolio of applications and technical projects. Repositories will be added as they are ready for professional review.
+
